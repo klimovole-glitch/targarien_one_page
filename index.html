@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дейенерис Таргариен — one page</title>
+<meta name="description" content="Фанатский сайт о Дейенерис Таргариен: биография, факты, близкие люди, драконы, галерея, титулы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;900&family=Forum&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-shade" id="topShade" aria-hidden="true"></div>
+
+<header class="top">
+  <a href="#hero" class="logo"><b>DAENERYS</b><small>TARGARYEN</small></a>
+  <nav id="nav" aria-label="Главное меню"></nav>
+  <button class="burger" id="burger" aria-label="Открыть меню" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+
+<div id="menu" class="menu" hidden>
+  <div class="menu-top"><b class="logo-s">DAENERYS</b><button id="menuClose" class="x" aria-label="Закрыть меню">Закрыть ✕</button></div>
+  <div id="menuList"></div>
+</div>
+
+<main>
+<section id="hero" class="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="img/gallery-1.jpg" aria-hidden="true">
+    <source src="img/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade"></div>
+
+  <div class="hero-content">
+    <h1>ДЕЙЕНЕРИС</h1>
+    <span class="line"></span>
+    <p class="sub">ТАРГАРИЕН</p>
+    <p class="motto">«Огонь и кровь»</p>
+  </div>
+</section>
+
+<section id="bio" class="s">
+  <div class="wrap">
+    <h2>О персонаже</h2>
+    <div class="bio">
+      <div class="ph" role="img" aria-label="Портрет Дейенерис Таргариен" style="--img:url('img/bio.jpg')"></div>
+      <div class="bio-text">
+        <p>Дейенерис из дома Таргариенов родилась на Драконьем Камне в ночь страшного шторма, за что её прозвали Бурерождённой. Детство она провела в изгнании вместе со старшим братом Визерисом.</p>
+        <p>Брат выдал её замуж за кхала Дрого. После его смерти Дейенерис вышла из погребального костра невредимой, с тремя новорождёнными драконами.</p>
+        <p>Она освободила рабов городов Залива Работорговцев и повела армию в Вестерос, чтобы вернуть трон своей семьи.</p>
+        <small>Сведения из книг и сериала различаются; отличия отмечаются пометкой.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="path" class="s">
+  <div class="wrap">
+    <h2>Путь Дейенерис</h2>
+    <div class="path" id="pathList"></div>
+    <p class="path-note">Маршрут показан по сериалу «Игра престолов». В книгах Дейенерис пока не добралась до Вестероса.</p>
+  </div>
+</section>
+
+<section id="facts" class="s"><div class="wrap"><h2>Интересные факты</h2><div class="grid" id="factsGrid" style="--cols:4"></div></div></section>
+<section id="people" class="s"><div class="wrap"><h2>Близкие люди</h2><div class="grid" id="peopleGrid" style="--cols:5;--h:360px"></div></div></section>
+<section id="dragons" class="s"><div class="wrap"><h2>Драконы</h2><div class="grid" id="dragonsGrid" style="--cols:3;--h:440px"></div></div></section>
+<section id="gallery" class="s"><div class="wrap"><h2>Галерея</h2><div class="gallery" id="galleryGrid"></div></div></section>
+<section id="titles" class="s"><div class="wrap"><h2>Титулы и способности</h2><div class="grid" id="titlesGrid" style="--cols:3"></div></div></section>
+
+<section id="contact" class="s">
+  <div class="wrap narrow">
+    <h2 class="big">Напишите нам</h2>
+    <p class="lead">Расскажите о визите или задайте вопрос автору сайта.</p>
+    <form id="form" novalidate>
+      <label>Имя<input name="name" autocomplete="name" required></label>
+      <label>Электронная почта<input name="email" type="email" autocomplete="email" required><em>Введите адрес в формате name@example.ru</em></label>
+      <label>Сообщение<textarea name="message" rows="3" required></textarea></label>
+      <div class="center"><button class="btn" type="submit">Отправить →</button></div>
+    </form>
+    <div class="status" id="status"><i></i><h3>Статус отправки</h3><p>Здесь появится статус вашего сообщения.</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fnav" id="fnav"></div>
+    <p class="gold">Ссылки на первоисточники: книжная серия · сериал</p>
+    <p>Учебный проект · автор: Климов О. В., группа ИСП-341</p>
+    <p class="dim">© 2026 Daenerys One-page</p>
+    <a href="#hero" class="gold up">К началу ↑</a>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"><span>✓</span><div><b>Проверка пройдена</b><small>Форма заполнена корректно.</small></div></div>
+
+<div id="viewer" class="viewer" hidden><div class="vbox"><div class="vtop"><small>Просмотр</small><button class="x gold" id="vClose">Закрыть ✕</button></div><div class="ph" id="vPhoto"></div></div></div>
+
+<div id="detail" class="detail" hidden></div>
+
+<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+<script src="script.js" defer></script>
+</body>
+</html>
