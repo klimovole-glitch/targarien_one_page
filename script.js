@@ -5,54 +5,41 @@ const NAV = [
   ['ДРАКОНЫ','dragons'],['ГАЛЕРЕЯ','gallery'],['ТИТУЛЫ','titles'],['КОНТАКТЫ','contact']
 ];
 
-const FACTS = [
-  ['01','Буря','Родилась на Драконьем Камне в ночь бури.'],
-  ['02','Огонь','Вышла из погребального костра с тремя драконами.'],
-  ['03','Свобода','Освободила рабов Залива Работорговцев.'],
-  ['04','Драконы','Первые драконы в мире почти за полтора века.']
-];
-
-const TITLES = [
-  ['Бурерождённая','Родилась в ночь шторма на Драконьем Камне.'],
-  ['Мать драконов','Хозяйка трёх драконов, вылупившихся из окаменевших яиц.'],
-  ['Разрушительница оков','Освободила рабов Залива Работорговцев.']
-];
-
 const PEOPLE = [
   {
     id:'p0',
     name:'Джорах Мормонт',
     sub:'Рыцарь, первый советник',
     text:'Изгнанный рыцарь с Медвежьего острова. Первым присягнул Дейенерис и стал её советником и защитником.',
-    img:'img/jorah.jpg'
+    img:'img/jorah.webp'
   },
   {
     id:'p1',
     name:'Миссандея',
     sub:'Переводчица и советница',
     text:'Бывшая рабыня из Наата. Знает множество языков, переводит для Дейенерис и помогает ей советом.',
-    img:'img/missandei.jpg'
+    img:'img/missandei.webp'
   },
   {
     id:'p2',
     name:'Серый Червь',
     sub:'Командир Безупречных',
     text:'Бывший раб-солдат, получивший свободу. Командует Безупречными и верно служит Дейенерис.',
-    img:'img/grey-worm.jpg'
+    img:'img/grey-worm.webp'
   },
   {
     id:'p3',
     name:'Барристан Селми',
     sub:'Лорд-командующий гвардии',
     text:'Бывший лорд-командующий Королевской гвардии. Служил нескольким королям, а затем перешёл на сторону Дейенерис.',
-    img:'img/barristan.jpg'
+    img:'img/barristan.webp'
   },
   {
     id:'p4',
     name:'Дарио Нахарис',
     sub:'Наёмник, командир отряда',
     text:'Наёмник и командир собственного отряда. Встал на сторону Дейенерис и сражался за неё.',
-    img:'img/daario.jpg'
+    img:'img/daario.webp'
   }
 ];
 
@@ -63,7 +50,7 @@ const DRAGONS = [
     sub:'Чёрный дракон, самый крупный и свирепый.',
     role:'Чёрный дракон',
     text:'Самый крупный и свирепый из трёх драконов Дейенерис. Назван в честь кхала Дрого.',
-    img:'img/drogon.jpg'
+    img:'img/drogon.webp'
   },
   {
     id:'d1',
@@ -71,7 +58,7 @@ const DRAGONS = [
     sub:'Зелёный дракон, назван в честь брата Рейгара.',
     role:'Зелёный дракон',
     text:'Зелёный дракон, названный в честь брата Дейенерис Рейгара.',
-    img:'img/rhaegal.jpg'
+    img:'img/rhaegal.webp'
   },
   {
     id:'d2',
@@ -79,28 +66,17 @@ const DRAGONS = [
     sub:'Кремовый дракон, назван в честь брата Визериса.',
     role:'Кремовый дракон',
     text:'Кремовый дракон, названный в честь брата Дейенерис Визериса.',
-    img:'img/viserion.jpg'
+    img:'img/viserion.webp'
   }
 ];
 
-const PATH = [
-  ['01','Драконий Камень','Начало пути','Дейенерис родилась на острове в ночь шторма. Вскоре после её рождения остров перешёл к врагам дома Таргариен, а верные слуги увезли её вместе с братом Визерисом за Узкое море.'],
-  ['02','Браавос и Вольные города','Изгнание','Брат и сестра нашли убежище в Браавосе, а затем долго скитались по Вольным городам. Визерис мечтал вернуть трон и считал сестру лишь разменной монетой.'],
-  ['03','Пентос','Свадьба и три яйца','Магистр Иллирио Мопатис дал им приют. Визерис выдал сестру замуж за кхала Дрого, чтобы получить войско. На свадьбу Дейенерис подарили три окаменевших драконьих яйца.'],
-  ['04','Дотракийское море','Костёр','Дейенерис стала кхалиси и научилась быть сильной. После смерти Дрого она вошла в его погребальный костёр с яйцами и вышла невредимой, с тремя живыми драконами.'],
-  ['05','Красная пустошь','Через пустыню','Остатки кхаласара шли через пустыню без воды, и многие не дошли. Дейенерис вывела тех, кто выжил, к городу Кварт.'],
-  ['06','Кварт','Дом Бессмертных','Правители города не дали ей помощи, а драконов похитили. Дейенерис пришлось отбивать их в Доме Бессмертных.'],
-  ['07','Залив Работорговцев','Освободительница','В Астапоре она получила армию Безупречных и дала им свободу, затем освободила Юнкай и Миэрин. В Миэрине осталась править как королева.'],
-  ['08','Вестерос: Драконий Камень','Возвращение','Дейенерис пересекла Узкое море с флотом и высадилась на острове, где родилась. Отсюда начался её поход за Железный трон.']
-];
-
 const GALLERY = [
-  'img/gallery-1.jpg',
-  'img/gallery-2.jpg',
-  'img/gallery-4.jpg',
-  'img/gallery-3.jpg',
-  'img/gallery-5.jpg',
-  'img/gallery-6.jpg'
+  'img/gallery-1.webp',
+  'img/gallery-2.webp',
+  'img/gallery-4.webp',
+  'img/gallery-3.webp',
+  'img/gallery-5.webp',
+  'img/gallery-6.webp'
 ];
 
 const $ = selector => document.querySelector(selector);
@@ -121,21 +97,21 @@ const imgStyle = img => img
    НАВИГАЦИЯ И МОБИЛЬНОЕ МЕНЮ
    ========================================= */
 
-const navLinks = NAV.map(([label,id]) =>
-  `<a href="#${id}">${label}</a>`
-).join('');
-
-$('#nav').innerHTML = navLinks;
-$('#fnav').innerHTML = navLinks;
-$('#menuList').innerHTML = navLinks;
-
 const menu = $('#menu');
 const burger = $('#burger');
 
+const overlays = ['#menu', '#viewer', '#detail'];
+let detailTrigger = null;
+const syncOverlay = () => {
+  const active = overlays.map(id => $(id)).find(el => !el.hidden);
+  for (const el of document.querySelectorAll('header, main, footer, #toTop')) el.inert = Boolean(active);
+  document.body.classList.toggle('modal-open', Boolean(active));
+};
 const closeMenu = (restoreFocus = false) => {
   if (menu.hidden) return;
 
   menu.hidden = true;
+  syncOverlay();
 
   burger.setAttribute('aria-expanded','false');
   burger.setAttribute('aria-label','Открыть меню');
@@ -152,6 +128,7 @@ burger.addEventListener('click', () => {
   }
 
   menu.hidden = false;
+  syncOverlay();
 
   burger.setAttribute('aria-expanded','true');
   burger.setAttribute('aria-label','Закрыть меню');
@@ -166,82 +143,14 @@ $('#menuClose').addEventListener('click', () => {
 $('#menuList').addEventListener('click', event => {
   if (event.target.closest('a')) {
     closeMenu(false);
+    const target = document.querySelector(event.target.closest('a').hash);
+    if (target) { target.tabIndex = -1; target.focus({preventScroll:true}); }
   }
 });
 
 /* =========================================
    РЕНДЕР КАРТОЧЕК
    ========================================= */
-
-$('#factsGrid').innerHTML = FACTS.map(
-  ([number,title,copy]) => `
-    <article class="tcard">
-      <div class="num">${number}</div>
-      <h3>${title}</h3>
-      <p>${copy}</p>
-    </article>
-  `
-).join('');
-
-$('#titlesGrid').innerHTML = TITLES.map(
-  ([title,copy]) => `
-    <article class="tcard">
-      <h3>${title}</h3>
-      <p>${copy}</p>
-    </article>
-  `
-).join('');
-
-const card = item => `
-  <a
-    class="icard"
-    href="#d-${item.id}"
-    aria-label="Подробнее: ${item.name}"
-  >
-    <div
-      class="ph"
-      role="img"
-      aria-label="${item.name}"
-      ${imgStyle(item.img)}
-    ></div>
-
-    <div>
-      <h3>${item.name}</h3>
-      <p>${item.sub}</p>
-    </div>
-  </a>
-`;
-
-$('#peopleGrid').innerHTML = PEOPLE.map(card).join('');
-
-$('#dragonsGrid').innerHTML = DRAGONS.map(card).join('');
-
-$('#pathList').innerHTML = PATH.map((stop,index) => `
-  <article class="stop${index === 0 ? ' start' : ''}${index === PATH.length-1 ? ' end' : ''}">
-    <div class="box">
-      <span class="num">${stop[0]}</span>
-      <h3>${stop[1]}</h3>
-      <span class="tag">${stop[2]}</span>
-      <p>${stop[3]}</p>
-    </div>
-  </article>
-`).join('');
-
-/* =========================================
-   ГАЛЕРЕЯ
-   ========================================= */
-
-$('#galleryGrid').innerHTML = GALLERY.map(
-  (img,index) => `
-    <button
-      type="button"
-      class="ph"
-      data-k="${index}"
-      aria-label="Открыть фотографию ${index+1}"
-      ${imgStyle(img)}
-    ></button>
-  `
-).join('');
 
 /* =========================================
    ЛАЙТБОКС
@@ -292,6 +201,7 @@ function closeViewer() {
   if (viewer.hidden) return;
 
   viewer.hidden = true;
+  syncOverlay();
 
   if (galleryTrigger) {
     galleryTrigger.focus({preventScroll:true});
@@ -311,6 +221,7 @@ function showPhoto(index) {
   );
 
   viewerPhoto.classList.remove('zoomed');
+  viewerPhoto.setAttribute('aria-pressed','false');
 
   viewerPhoto.setAttribute(
     'aria-label',
@@ -328,6 +239,7 @@ $('#galleryGrid').addEventListener('click', event => {
   showPhoto(Number(button.dataset.k));
 
   viewer.hidden = false;
+  syncOverlay();
 
   viewerClose.focus();
 });
@@ -341,7 +253,7 @@ viewer.addEventListener('click', event => {
 });
 
 viewerPhoto.addEventListener('click', () => {
-  viewerPhoto.classList.toggle('zoomed');
+  viewerPhoto.setAttribute('aria-pressed', String(viewerPhoto.classList.toggle('zoomed')));
 });
 
 /* =========================================
@@ -360,11 +272,17 @@ function route() {
     ? location.hash.slice(3)
     : '';
 
-  const item = ALL[id];
+  const item = Object.hasOwn(ALL, id) ? ALL[id] : null;
   const box = $('#detail');
 
   if (!item) {
-    box.hidden = true;
+    const wasOpen = !box.hidden;
+    if (wasOpen) {
+      box.hidden = true;
+      syncOverlay();
+    }
+    if (wasOpen && detailTrigger) detailTrigger.focus({preventScroll:true});
+    detailTrigger = null;
     return;
   }
 
@@ -404,14 +322,17 @@ function route() {
     </div>
   `;
 
+  if (box.hidden) detailTrigger = document.activeElement;
   box.hidden = false;
-
+  syncOverlay();
   box.scrollTop = 0;
+  box.querySelector('h1').tabIndex = -1;
+  box.querySelector('h1').focus({preventScroll:true});
 }
 
 window.addEventListener('hashchange', route);
 
-route();
+if (location.hash.startsWith("#d-")) route();
 
 /* =========================================
    ФОРМА ОБРАТНОЙ СВЯЗИ
@@ -427,7 +348,7 @@ const setStatus = (kind,message) => {
   status.querySelector('p').textContent = message;
 };
 
-form.addEventListener('submit', event => {
+form.addEventListener('submit', async event => {
   event.preventDefault();
 
   const fields = form.elements;
@@ -473,16 +394,35 @@ form.addEventListener('submit', event => {
     return;
   }
 
-  setStatus(
-    'ok',
-    'Проверка пройдена. Для реальной отправки подключите почтовый сервис или серверный обработчик.'
-  );
-
-  toast.classList.add('show');
-
-  window.setTimeout(() => {
-    toast.classList.remove('show');
-  },2500);
+  const endpoint = form.dataset.endpoint.trim();
+  if (!/^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(endpoint)) {
+    setStatus('bad', 'Поля заполнены правильно. Отправка недоступна: владелец сайта ещё не подключил Formspree.');
+    return;
+  }
+  const submit = form.querySelector('button[type="submit"]');
+  if (submit.disabled) return;
+  submit.disabled = true;
+  form.setAttribute('aria-busy','true');
+  setStatus('', 'Отправляем сообщение…');
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const payload = new FormData(form);
+    const response = await fetch(endpoint, {method:'POST', body:payload, headers:{Accept:'application/json'}, signal:controller.signal});
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    setStatus('ok', 'Сообщение успешно отправлено.');
+    form.reset();
+    toast.querySelector('b').textContent = 'Сообщение отправлено';
+    toast.querySelector('small').textContent = 'Спасибо за обратную связь!';
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'),2500);
+  } catch {
+    setStatus('bad', 'Не удалось отправить сообщение. Проверьте подключение и повторите попытку.');
+  } finally {
+    clearTimeout(timeout);
+    submit.disabled = false;
+    form.removeAttribute('aria-busy');
+  }
 });
 
 form.addEventListener('input', event => {
@@ -516,6 +456,7 @@ function updateScrollUI() {
   topShade.classList.toggle('visible', y > 40);
 
   toTop.classList.toggle('show', y > 500);
+  toTop.tabIndex = y > 500 ? 0 : -1;
 }
 
 window.addEventListener(
@@ -533,7 +474,8 @@ toTop.addEventListener('click', () => {
   });
 });
 
-updateScrollUI();
+// Default top-of-page state is already reflected in the HTML.
+
 
 /* =========================================
    БИОГРАФИЯ — ИСПРАВЛЕНИЕ HOVER
@@ -586,17 +528,6 @@ let revealObserver = null;
 let resetObserver = null;
 
 /* Задержка появления карточек по очереди */
-
-document.querySelectorAll('.grid').forEach(grid => {
-  if (grid.closest('#gallery')) return;
-
-  [...grid.children].forEach((child,index) => {
-    child.style.setProperty(
-      '--d',
-      `${Math.min(index * 65,260)}ms`
-    );
-  });
-});
 
 function setupReveal() {
 
@@ -675,13 +606,14 @@ function setupReveal() {
   });
 }
 
-setupReveal();
+window.addEventListener("scroll", setupReveal, {once:true,passive:true});
 
 /* =========================================
    ОТСЛЕЖИВАНИЕ ТЕКУЩЕЙ СЕКЦИИ
    ========================================= */
 
-if ('IntersectionObserver' in window) {
+function setupNavObserver() {
+  if (!('IntersectionObserver' in window)) return;
 
   const navObserver = new IntersectionObserver(
     entries => {
@@ -720,16 +652,28 @@ if ('IntersectionObserver' in window) {
   });
 }
 
+window.addEventListener("scroll", setupNavObserver, {once:true,passive:true});
+
 /* =========================================
    УПРАВЛЕНИЕ С КЛАВИАТУРЫ
    ========================================= */
 
 document.addEventListener('keydown', event => {
 
+  const modal = overlays.map(id => $(id)).find(el => !el.hidden);
+  if (modal && event.key === 'Tab') {
+    const items = [...modal.querySelectorAll('a[href],button:not([disabled]),input,textarea')].filter(el => el.getClientRects().length);
+    if (items.length && (event.shiftKey ? document.activeElement === items[0] || !items.includes(document.activeElement) : document.activeElement === items.at(-1))) {
+      event.preventDefault();
+      (event.shiftKey ? items.at(-1) : items[0]).focus();
+    }
+  }
   if (event.key === 'Escape') {
 
     if (!viewer.hidden) {
       closeViewer();
+    } else if (!$('#detail').hidden) {
+      location.hash = location.hash.startsWith('#d-p') ? '#people' : '#dragons';
     } else {
       closeMenu(true);
     }
@@ -799,7 +743,7 @@ function playHero() {
   heroVideo.playsInline = true;
 
   if (!heroVideo.poster) {
-    heroVideo.poster = 'img/gallery-1.jpg';
+    heroVideo.poster = 'img/gallery-1.webp';
   }
 
   if (motionPreference.matches) {
@@ -814,7 +758,12 @@ function playHero() {
 
   }
 
-  heroVideo.autoplay = true;
+  const source = heroVideo.querySelector('source');
+  if (source && !source.getAttribute('src')) {
+    source.src = source.dataset.src;
+    heroVideo.load();
+  }
+  heroVideo.autoplay = false; // playback is controlled explicitly by the visibility and pause state
 
   const attempt = heroVideo.play();
 
@@ -853,7 +802,6 @@ if (heroVideo) {
     'error',
     'pause',
     'ended',
-    'waiting',
     'emptied'
   ].forEach(event => {
 
@@ -875,42 +823,37 @@ if (heroVideo) {
 
   }
 
-  playHero();
-
-  document.addEventListener(
-    'pointerdown',
-    () => {
-
-      if (
-        !hero.classList.contains('video-playing') &&
-        !heroVideo.error
-      ) {
-        playHero();
-      }
-
-    },
-    {
-      once:true,
-      passive:true
+  // Autoplay the silent, original-quality background after the poster.
+  // Resume when the hero becomes visible again; no playback controls.
+  let inView = true;
+  let firstPaintComplete = false;
+  const reconcilePlayback = () => {
+    if (firstPaintComplete && inView &&
+        !document.hidden && !motionPreference.matches && !navigator.connection?.saveData) {
+      if (heroVideo.paused) playHero();
+    } else {
+      ++playGeneration;
+      heroVideo.pause();
     }
+  };
+  motionPreference.addEventListener('change', reconcilePlayback);
+  document.addEventListener('visibilitychange', reconcilePlayback);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      reconcilePlayback();
+    }).observe(hero);
+  }
+  const startAfterPoster = () => requestAnimationFrame(() =>
+    requestAnimationFrame(() => {
+      firstPaintComplete = true;
+      reconcilePlayback();
+    })
   );
-
-  window.addEventListener(
-    'load',
-    () => {
-
-      if (
-        !hero.classList.contains('video-playing') &&
-        !heroVideo.error
-      ) {
-        playHero();
-      }
-
-    },
-    {
-      once:true
-    }
-  );
+  if (document.readyState === 'complete') startAfterPoster();
+  else window.addEventListener('load', startAfterPoster, {once:true});
+  // Retry on a legitimate user gesture if autoplay was blocked by the browser.
+  document.addEventListener('pointerdown', reconcilePlayback, {once:true,passive:true});
 
 }
 
@@ -1033,49 +976,8 @@ window.addEventListener(
    ПОБУКВЕННАЯ АНИМАЦИЯ ЗАГОЛОВКА
    ========================================= */
 
-const heroTitle = $('.hero h1');
-
-if (
-  heroTitle &&
-  !motionPreference.matches
-) {
-
-  const title = heroTitle.textContent;
-
-  heroTitle.setAttribute(
-    'aria-label',
-    title
-  );
-
-  heroTitle.dataset.title = title;
-
-  heroTitle.textContent = '';
-
-  [...title].forEach((char,index) => {
-
-    const span = document.createElement('span');
-
-    span.className = 'ch';
-
-    span.textContent = char === ' '
-      ? '\u00A0'
-      : char;
-
-    span.setAttribute(
-      'aria-hidden',
-      'true'
-    );
-
-    span.style.setProperty(
-      '--i',
-      index
-    );
-
-    heroTitle.appendChild(span);
-
-  });
-
-}
+// Keep the main heading visible on the first paint. Scroll and hover
+// animations remain available for the rest of the site.
 
 /* =========================================
    RIPPLE — ЭФФЕКТ НАЖАТИЯ НА КНОПКУ
@@ -1154,8 +1056,12 @@ scrollBar.setAttribute(
 
 document.body.appendChild(scrollBar);
 
+let progressFrame = 0;
 function updateScrollBar() {
-
+  if (progressFrame) return;
+  progressFrame = requestAnimationFrame(() => {
+    progressFrame = 0;
+    if (window.scrollY === 0) { scrollBar.style.transform = 'scaleX(0)'; return; }
   const max =
     document.documentElement.scrollHeight -
     window.innerHeight;
@@ -1170,8 +1076,8 @@ function updateScrollBar() {
       )
     : 0;
 
-  scrollBar.style.width = `${pct}%`;
-
+  scrollBar.style.transform = `scaleX(${pct / 100})`;
+  });
 }
 
 window.addEventListener(
@@ -1185,31 +1091,17 @@ window.addEventListener(
   updateScrollBar
 );
 
-window.addEventListener(
-  'load',
-  updateScrollBar,
-  {once:true}
-);
 
-updateScrollBar();
 
 /* =========================================
    ПОСЛЕДОВАТЕЛЬНОЕ ПОЯВЛЕНИЕ ПУНКТОВ МЕНЮ
    ========================================= */
 
-document.querySelectorAll('#menuList a')
-  .forEach((link,index) => {
-
-    link.style.setProperty(
-      '--i',
-      index
-    );
-
-  });
-
 /* =========================================
    ПОДДЕРЖКА PREFERS-REDUCED-MOTION
    ========================================= */
+
+window.matchMedia('(min-width: 851px)').addEventListener('change', event => { if (event.matches) closeMenu(false); });
 
 const motionChanged = () => {
 
@@ -1217,7 +1109,11 @@ const motionChanged = () => {
 
   setupReveal();
 
-  playHero();
+  if (motionPreference.matches && heroVideo) {
+    ++playGeneration;
+    heroVideo.pause();
+    videoFallback();
+  }
 
 };
 

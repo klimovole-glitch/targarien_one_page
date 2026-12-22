@@ -5,10 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Дейенерис Таргариен — one page</title>
 <meta name="description" content="Фанатский сайт о Дейенерис Таргариен: биография, факты, близкие люди, драконы, галерея, титулы.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;900&family=Forum&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="img/gallery-1.webp" as="image" fetchpriority="high">
+<link rel="preload" href="fonts/forum-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/forum-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cinzel-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.min.css">
 </head>
 <body>
 
@@ -16,19 +19,23 @@
 
 <header class="top">
   <a href="#hero" class="logo"><b>DAENERYS</b><small>TARGARYEN</small></a>
-  <nav id="nav" aria-label="Главное меню"></nav>
+  <nav id="nav" aria-label="Главное меню">
+<a href="#bio">БИО</a><a href="#path">ПУТЬ ДЕЙЕНЕРИС</a><a href="#facts">ФАКТЫ</a><a href="#people">БЛИЗКИЕ</a><a href="#dragons">ДРАКОНЫ</a><a href="#gallery">ГАЛЕРЕЯ</a><a href="#titles">ТИТУЛЫ</a><a href="#contact">КОНТАКТЫ</a>
+</nav>
   <button class="burger" id="burger" aria-label="Открыть меню" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
 </header>
 
-<div id="menu" class="menu" hidden>
+<div id="menu" class="menu" role="dialog" aria-modal="true" aria-label="Навигация" hidden>
   <div class="menu-top"><b class="logo-s">DAENERYS</b><button id="menuClose" class="x" aria-label="Закрыть меню">Закрыть ✕</button></div>
-  <div id="menuList"></div>
+  <div id="menuList">
+<a href="#bio">БИО</a><a href="#path">ПУТЬ ДЕЙЕНЕРИС</a><a href="#facts">ФАКТЫ</a><a href="#people">БЛИЗКИЕ</a><a href="#dragons">ДРАКОНЫ</a><a href="#gallery">ГАЛЕРЕЯ</a><a href="#titles">ТИТУЛЫ</a><a href="#contact">КОНТАКТЫ</a>
+</div>
 </div>
 
 <main>
 <section id="hero" class="hero">
-  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="img/gallery-1.jpg" aria-hidden="true">
-    <source src="img/hero.mp4" type="video/mp4">
+  <video class="hero-video" muted loop playsinline preload="none" poster="img/gallery-1.webp" aria-hidden="true">
+    <source data-src="img/hero.mp4" type="video/mp4">
   </video>
   <div class="hero-shade"></div>
 
@@ -44,7 +51,7 @@
   <div class="wrap">
     <h2>О персонаже</h2>
     <div class="bio">
-      <div class="ph" role="img" aria-label="Портрет Дейенерис Таргариен" style="--img:url('img/bio.jpg')"></div>
+      <div class="ph" role="img" aria-label="Портрет Дейенерис Таргариен" style="--img:url('img/bio.webp')"></div>
       <div class="bio-text">
         <p>Дейенерис из дома Таргариенов родилась на Драконьем Камне в ночь страшного шторма, за что её прозвали Бурерождённой. Детство она провела в изгнании вместе со старшим братом Визерисом.</p>
         <p>Брат выдал её замуж за кхала Дрого. После его смерти Дейенерис вышла из погребального костра невредимой, с тремя новорождёнными драконами.</p>
@@ -58,36 +65,323 @@
 <section id="path" class="s">
   <div class="wrap">
     <h2>Путь Дейенерис</h2>
-    <div class="path" id="pathList"></div>
+    <div class="path" id="pathList">
+
+  <article class="stop start">
+    <div class="box">
+      <span class="num">01</span>
+      <h3>Драконий Камень</h3>
+      <span class="tag">Начало пути</span>
+      <p>Дейенерис родилась на острове в ночь шторма. Вскоре после её рождения остров перешёл к врагам дома Таргариен, а верные слуги увезли её вместе с братом Визерисом за Узкое море.</p>
+    </div>
+  </article>
+
+  <article class="stop">
+    <div class="box">
+      <span class="num">02</span>
+      <h3>Браавос и Вольные города</h3>
+      <span class="tag">Изгнание</span>
+      <p>Брат и сестра нашли убежище в Браавосе, а затем долго скитались по Вольным городам. Визерис мечтал вернуть трон и считал сестру лишь разменной монетой.</p>
+    </div>
+  </article>
+
+  <article class="stop">
+    <div class="box">
+      <span class="num">03</span>
+      <h3>Пентос</h3>
+      <span class="tag">Свадьба и три яйца</span>
+      <p>Магистр Иллирио Мопатис дал им приют. Визерис выдал сестру замуж за кхала Дрого, чтобы получить войско. На свадьбу Дейенерис подарили три окаменевших драконьих яйца.</p>
+    </div>
+  </article>
+
+  <article class="stop">
+    <div class="box">
+      <span class="num">04</span>
+      <h3>Дотракийское море</h3>
+      <span class="tag">Костёр</span>
+      <p>Дейенерис стала кхалиси и научилась быть сильной. После смерти Дрого она вошла в его погребальный костёр с яйцами и вышла невредимой, с тремя живыми драконами.</p>
+    </div>
+  </article>
+
+  <article class="stop">
+    <div class="box">
+      <span class="num">05</span>
+      <h3>Красная пустошь</h3>
+      <span class="tag">Через пустыню</span>
+      <p>Остатки кхаласара шли через пустыню без воды, и многие не дошли. Дейенерис вывела тех, кто выжил, к городу Кварт.</p>
+    </div>
+  </article>
+
+  <article class="stop">
+    <div class="box">
+      <span class="num">06</span>
+      <h3>Кварт</h3>
+      <span class="tag">Дом Бессмертных</span>
+      <p>Правители города не дали ей помощи, а драконов похитили. Дейенерис пришлось отбивать их в Доме Бессмертных.</p>
+    </div>
+  </article>
+
+  <article class="stop">
+    <div class="box">
+      <span class="num">07</span>
+      <h3>Залив Работорговцев</h3>
+      <span class="tag">Освободительница</span>
+      <p>В Астапоре она получила армию Безупречных и дала им свободу, затем освободила Юнкай и Миэрин. В Миэрине осталась править как королева.</p>
+    </div>
+  </article>
+
+  <article class="stop end">
+    <div class="box">
+      <span class="num">08</span>
+      <h3>Вестерос: Драконий Камень</h3>
+      <span class="tag">Возвращение</span>
+      <p>Дейенерис пересекла Узкое море с флотом и высадилась на острове, где родилась. Отсюда начался её поход за Железный трон.</p>
+    </div>
+  </article>
+
+</div>
     <p class="path-note">Маршрут показан по сериалу «Игра престолов». В книгах Дейенерис пока не добралась до Вестероса.</p>
   </div>
 </section>
 
-<section id="facts" class="s"><div class="wrap"><h2>Интересные факты</h2><div class="grid" id="factsGrid" style="--cols:4"></div></div></section>
-<section id="people" class="s"><div class="wrap"><h2>Близкие люди</h2><div class="grid" id="peopleGrid" style="--cols:5;--h:360px"></div></div></section>
-<section id="dragons" class="s"><div class="wrap"><h2>Драконы</h2><div class="grid" id="dragonsGrid" style="--cols:3;--h:440px"></div></div></section>
-<section id="gallery" class="s"><div class="wrap"><h2>Галерея</h2><div class="gallery" id="galleryGrid"></div></div></section>
-<section id="titles" class="s"><div class="wrap"><h2>Титулы и способности</h2><div class="grid" id="titlesGrid" style="--cols:3"></div></div></section>
+<section id="facts" class="s"><div class="wrap"><h2>Интересные факты</h2><div class="grid" id="factsGrid" style="--cols:4">
+
+    <article class="tcard">
+      <div class="num">01</div>
+      <h3>Буря</h3>
+      <p>Родилась на Драконьем Камне в ночь бури.</p>
+    </article>
+  
+    <article class="tcard">
+      <div class="num">02</div>
+      <h3>Огонь</h3>
+      <p>Вышла из погребального костра с тремя драконами.</p>
+    </article>
+  
+    <article class="tcard">
+      <div class="num">03</div>
+      <h3>Свобода</h3>
+      <p>Освободила рабов Залива Работорговцев.</p>
+    </article>
+  
+    <article class="tcard">
+      <div class="num">04</div>
+      <h3>Драконы</h3>
+      <p>Первые драконы в мире почти за полтора века.</p>
+    </article>
+  
+</div></div></section>
+<section id="people" class="s"><div class="wrap"><h2>Близкие люди</h2><div class="grid" id="peopleGrid" style="--cols:5;--h:360px">
+
+  <a
+    class="icard"
+    href="#d-p0"
+    aria-label="Джорах Мормонт — Рыцарь, первый советник"
+  >
+    <div
+      class="ph"
+    ><img src="img/jorah.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Джорах Мормонт</h3>
+      <p>Рыцарь, первый советник</p>
+    </div>
+  </a>
+
+  <a
+    class="icard"
+    href="#d-p1"
+    aria-label="Миссандея — Переводчица и советница"
+  >
+    <div
+      class="ph"
+    ><img src="img/missandei.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Миссандея</h3>
+      <p>Переводчица и советница</p>
+    </div>
+  </a>
+
+  <a
+    class="icard"
+    href="#d-p2"
+    aria-label="Серый Червь — Командир Безупречных"
+  >
+    <div
+      class="ph"
+    ><img src="img/grey-worm.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Серый Червь</h3>
+      <p>Командир Безупречных</p>
+    </div>
+  </a>
+
+  <a
+    class="icard"
+    href="#d-p3"
+    aria-label="Барристан Селми — Лорд-командующий гвардии"
+  >
+    <div
+      class="ph"
+    ><img src="img/barristan.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Барристан Селми</h3>
+      <p>Лорд-командующий гвардии</p>
+    </div>
+  </a>
+
+  <a
+    class="icard"
+    href="#d-p4"
+    aria-label="Дарио Нахарис — Наёмник, командир отряда"
+  >
+    <div
+      class="ph"
+    ><img src="img/daario.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Дарио Нахарис</h3>
+      <p>Наёмник, командир отряда</p>
+    </div>
+  </a>
+
+</div></div></section>
+<section id="dragons" class="s"><div class="wrap"><h2>Драконы</h2><div class="grid" id="dragonsGrid" style="--cols:3;--h:440px">
+
+  <a
+    class="icard"
+    href="#d-d0"
+    aria-label="Дрогон — Чёрный дракон, самый крупный и свирепый."
+  >
+    <div
+      class="ph"
+    ><img src="img/drogon.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Дрогон</h3>
+      <p>Чёрный дракон, самый крупный и свирепый.</p>
+    </div>
+  </a>
+
+  <a
+    class="icard"
+    href="#d-d1"
+    aria-label="Рейгаль — Зелёный дракон, назван в честь брата Рейгара."
+  >
+    <div
+      class="ph"
+    ><img src="img/rhaegal.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Рейгаль</h3>
+      <p>Зелёный дракон, назван в честь брата Рейгара.</p>
+    </div>
+  </a>
+
+  <a
+    class="icard"
+    href="#d-d2"
+    aria-label="Визерион — Кремовый дракон, назван в честь брата Визериса."
+  >
+    <div
+      class="ph"
+    ><img src="img/viserion.webp" alt="" loading="lazy" decoding="async"></div>
+
+    <div>
+      <h3>Визерион</h3>
+      <p>Кремовый дракон, назван в честь брата Визериса.</p>
+    </div>
+  </a>
+
+</div></div></section>
+<section id="gallery" class="s"><div class="wrap"><h2>Галерея</h2><div class="gallery" id="galleryGrid">
+
+    <button
+      type="button"
+      class="ph"
+      data-k="0"
+      aria-label="Открыть фотографию 1"
+    ><img src="img/gallery-1.webp" alt="" loading="lazy" decoding="async"></button>
+  
+    <button
+      type="button"
+      class="ph"
+      data-k="1"
+      aria-label="Открыть фотографию 2"
+    ><img src="img/gallery-2.webp" alt="" loading="lazy" decoding="async"></button>
+  
+    <button
+      type="button"
+      class="ph"
+      data-k="2"
+      aria-label="Открыть фотографию 3"
+    ><img src="img/gallery-4.webp" alt="" loading="lazy" decoding="async"></button>
+  
+    <button
+      type="button"
+      class="ph"
+      data-k="3"
+      aria-label="Открыть фотографию 4"
+    ><img src="img/gallery-3.webp" alt="" loading="lazy" decoding="async"></button>
+  
+    <button
+      type="button"
+      class="ph"
+      data-k="4"
+      aria-label="Открыть фотографию 5"
+    ><img src="img/gallery-5.webp" alt="" loading="lazy" decoding="async"></button>
+  
+    <button
+      type="button"
+      class="ph"
+      data-k="5"
+      aria-label="Открыть фотографию 6"
+    ><img src="img/gallery-6.webp" alt="" loading="lazy" decoding="async"></button>
+  
+</div></div></section>
+<section id="titles" class="s"><div class="wrap"><h2>Титулы и способности</h2><div class="grid" id="titlesGrid" style="--cols:3">
+
+    <article class="tcard">
+      <h3>Бурерождённая</h3>
+      <p>Родилась в ночь шторма на Драконьем Камне.</p>
+    </article>
+  
+    <article class="tcard">
+      <h3>Мать драконов</h3>
+      <p>Хозяйка трёх драконов, вылупившихся из окаменевших яиц.</p>
+    </article>
+  
+    <article class="tcard">
+      <h3>Разрушительница оков</h3>
+      <p>Освободила рабов Залива Работорговцев.</p>
+    </article>
+  
+</div></div></section>
 
 <section id="contact" class="s">
   <div class="wrap narrow">
     <h2 class="big">Напишите нам</h2>
     <p class="lead">Расскажите о визите или задайте вопрос автору сайта.</p>
-    <form id="form" novalidate>
-      <label>Имя<input name="name" autocomplete="name" required></label>
-      <label>Электронная почта<input name="email" type="email" autocomplete="email" required><em>Введите адрес в формате name@example.ru</em></label>
-      <label>Сообщение<textarea name="message" rows="3" required></textarea></label>
+    <form id="form" novalidate data-endpoint="https://formspree.io/f/xpprygvd">
+      <label>Имя<input name="name" autocomplete="name" maxlength="100" required></label>
+      <label>Электронная почта<input name="email" type="email" autocomplete="email" maxlength="254" required><em>Введите адрес в формате name@example.ru</em></label>
+      <label>Сообщение<textarea name="message" rows="3" maxlength="2000" required></textarea></label>
       <div class="center"><button class="btn" type="submit">Отправить →</button></div>
     </form>
-    <div class="status" id="status"><i></i><h3>Статус отправки</h3><p>Здесь появится статус вашего сообщения.</p></div>
+    <div class="status" id="status" role="status" aria-live="polite"><i></i><h3>Статус отправки</h3><p>Здесь появится статус вашего сообщения.</p></div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="fnav" id="fnav"></div>
-    <p class="gold">Ссылки на первоисточники: книжная серия · сериал</p>
+    <div class="fnav" id="fnav">
+<a href="#bio">БИО</a><a href="#path">ПУТЬ ДЕЙЕНЕРИС</a><a href="#facts">ФАКТЫ</a><a href="#people">БЛИЗКИЕ</a><a href="#dragons">ДРАКОНЫ</a><a href="#gallery">ГАЛЕРЕЯ</a><a href="#titles">ТИТУЛЫ</a><a href="#contact">КОНТАКТЫ</a>
+</div>
+    <p class="gold">Первоисточники: <a href="https://georgerrmartin.com/grrm_book/a-game-of-thrones/">книжная серия</a> · <a href="https://www.hbo.com/game-of-thrones">сериал</a></p>
     <p>Учебный проект · автор: Климов О. В., группа ИСП-341</p>
     <p class="dim">© 2026 Daenerys One-page</p>
     <a href="#hero" class="gold up">К началу ↑</a>
@@ -96,12 +390,12 @@
 
 <div id="toast" class="toast" role="status" aria-live="polite"><span>✓</span><div><b>Проверка пройдена</b><small>Форма заполнена корректно.</small></div></div>
 
-<div id="viewer" class="viewer" hidden><div class="vbox"><div class="vtop"><small>Просмотр</small><button class="x gold" id="vClose">Закрыть ✕</button></div><div class="ph" id="vPhoto"></div></div></div>
+<div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Галерея" hidden><div class="vbox"><div class="vtop"><small>Просмотр</small><button class="x gold" id="vClose">Закрыть ✕</button></div><button type="button" class="ph" id="vPhoto" aria-label="Увеличить фотографию" aria-pressed="false"></button></div></div>
 
-<div id="detail" class="detail" hidden></div>
+<div id="detail" class="detail" role="dialog" aria-modal="true" aria-label="Подробности" hidden></div>
 
-<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+<button class="to-top" id="toTop" tabindex="-1" aria-label="Наверх">↑</button>
 
-<script src="script.js" defer></script>
+<script src="script.min.js" defer></script>
 </body>
 </html>

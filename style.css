@@ -33,7 +33,7 @@ nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;
 .burger{display:none;width:44px;height:44px;flex-direction:column;justify-content:center;align-items:center;gap:6px}
 .burger i{width:20px;height:1px;background:var(--gold)}
 /* Hero */
-.hero{position:relative;min-height:900px;min-height:100svh;height:900px;max-height:1100px;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 16px 60px;overflow:hidden;background:linear-gradient(180deg,rgba(13,8,9,.2),rgba(13,8,9,.65)),var(--bg) url("img/gallery-1.jpg") center/cover no-repeat;color:var(--text)}
+.hero{position:relative;min-height:900px;min-height:100svh;height:900px;max-height:1100px;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 16px 60px;overflow:hidden;background:linear-gradient(180deg,rgba(13,8,9,.2),rgba(13,8,9,.65)),var(--bg) url("img/gallery-1.webp") center/cover no-repeat;color:var(--text)}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0;display:block;pointer-events:none;filter:contrast(1.05) saturate(1.05) brightness(.95);transition:opacity .45s ease}
 .hero.video-playing:not(.video-fallback) .hero-video{opacity:1}
 .hero-shade{position:absolute;inset:0;z-index:1;background:radial-gradient(circle at 50% 43%,rgba(13,8,9,.12),rgba(13,8,9,.62) 72%),linear-gradient(180deg,rgba(13,8,9,.5),rgba(13,8,9,.28) 42%,var(--bg) 100%);pointer-events:none}
@@ -178,7 +178,7 @@ footer .wrap{display:grid;gap:8px;justify-items:center;text-align:center}
 .reveal.in{animation:revealIn .72s cubic-bezier(.2,.7,.2,1) var(--d,0ms) backwards}
 @keyframes revealIn{from{opacity:.35;translate:0 22px}to{opacity:1;translate:0 0}}
 .tcard.reveal.in,.icard.reveal.in,.bio.reveal.in{animation-name:revealSharp}
-@keyframes revealSharp{from{opacity:.35;translate:0 22px;filter:blur(3px)}to{opacity:1;translate:0 0;filter:none}}
+@keyframes revealSharp{from{opacity:.35;translate:0 22px}to{opacity:1;translate:0 0}}
 .stop.reveal.in{animation-name:revealSharp}
 .stop:nth-child(odd){--side:-22px}
 .stop:nth-child(even){--side:22px}
@@ -275,3 +275,43 @@ footer .wrap{display:grid;gap:8px;justify-items:center;text-align:center}
   .burger[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
   .burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 }
+
+/* Accessibility and regression fixes */
+body.modal-open { overflow: hidden; }
+#vPhoto { width: 100%; }
+#vPhoto:focus-visible { outline: 2px solid var(--gold); }
+.vbox { overflow: hidden; }
+.btn:disabled { cursor: wait; opacity: .7; }
+footer a:hover, footer a:focus-visible { text-decoration: underline; }
+#menuList a { min-height: 44px; display: flex; align-items: center; }
+.vstep, .x { min-width: 44px; min-height: 44px; }
+@media (max-width: 850px) {
+  .top nav { display: none; }
+  .top .burger { display: flex; position: absolute; right: 20px; top: 20px; }
+}
+@media (max-width: 420px) {
+  .vbox { padding: 10px; }
+  .vtop small { letter-spacing: 1px; }
+  .hero h1 { font-size: clamp(29px, 9.8vw, 40px); }
+  .dtext h1 { overflow-wrap: anywhere; }
+}
+
+/* Performance: intrinsic card sizing, lazy decoded images, compositor progress. */
+.ph > img{display:block;width:100%;height:100%;object-fit:cover}
+#scrollBar{width:100%;transform:scaleX(0);transform-origin:left center}
+.icard h3,.tcard h3,.icard p{overflow-wrap:anywhere}
+@media(min-width:761px) and (max-width:950px){
+  #peopleGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #factsGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero h1{font-size:clamp(42px,8.5vw,95px)}
+}
+
+.hero h1 .ch{animation-duration:.35s;animation-delay:calc(var(--i,0)*15ms)}
+.hero .line,.hero .sub,.hero .motto{animation-duration:.4s;animation-delay:0ms}
+.hero h1[data-title]::after{animation-duration:.7s;animation-delay:.45s}
+
+.hero h1,.hero .line,.hero .sub,.hero .motto{animation:none}
+
+/* CSS-only stagger avoids startup JS writes. */
+.grid > :nth-child(2){--d:65ms}.grid > :nth-child(3){--d:130ms}.grid > :nth-child(4){--d:195ms}.grid > :nth-child(n+5){--d:260ms}
+#menuList a:nth-child(2){--i:1}#menuList a:nth-child(3){--i:2}#menuList a:nth-child(4){--i:3}#menuList a:nth-child(5){--i:4}#menuList a:nth-child(6){--i:5}#menuList a:nth-child(7){--i:6}#menuList a:nth-child(8){--i:7}
