@@ -43,7 +43,7 @@
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Перейдите по [локальному адресу](http://127.0.0.1:8000/). Остановить сервер можно сочетанием Ctrl+C.
+Перейдите по https://klimovole-glitch.github.io/targarien_one_page/. Остановить сервер можно сочетанием Ctrl+C.
 
 ---
 
